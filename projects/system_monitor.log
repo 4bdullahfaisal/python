@@ -1,0 +1,12 @@
+[2026-08-18 12:23:58] [DEBUG] CPU usage: 5.4%
+[2026-08-18 12:23:58] [DEBUG] Memory usage: 77.0%
+[2026-08-18 12:23:58] [DEBUG] Disk usage: 65.7%
+[2026-08-18 12:23:58] [ERROR] Service nginx is NOT running!
+[2026-08-18 12:23:58] [ERROR] Service docker is NOT running!
+[2026-08-18 12:23:58] [ERROR] Service ssh is NOT running!
+[2026-08-18 12:32:08] [WARNING] CPU usage is high: 5.6%
+[2026-08-18 12:32:08] [DEBUG] Memory usage: 78.6%
+[2026-08-18 12:32:08] [DEBUG] Disk usage: 65.8%
+[2026-08-18 12:32:08] [ERROR] Service nginx is NOT running!
+[2026-08-18 12:32:08] [ERROR] Service docker is NOT running!
+[2026-08-18 12:32:08] [ERROR] Service ssh is NOT running!
